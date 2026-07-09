@@ -1,0 +1,10 @@
+{
+  "name": "BE HEALTHY WITH AI",
+  "description": "An AI-powered eye health screening and mobile scanner application utilizing computer vision for early detection of ocular diseases, with reports in English and Telugu.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
